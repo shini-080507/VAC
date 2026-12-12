@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Animation</title>
+
+<style>
+body {
+    background: #fff0f7;
+    font-family: Arial;
+    text-align: center;
+    padding: 50px;
+}
+
+/* Heading Animation */
+h1 {
+    color: #d45d9b;
+    animation: slide 2s ease-in-out;
+}
+
+/* Box Animation */
+.box {
+    width: 150px;
+    height: 150px;
+    background: #d58cb9;
+    border-radius: 20px;
+    margin: 50px auto;
+    animation: bounce 2s infinite;
+}
+
+/* Button Animation */
+button {
+    background: #9b6ca5;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+button:hover {
+    background: #d45d9b;
+    transform: scale(1.2);
+}
+
+/* Slide Animation */
+@keyframes slide {
+    from {
+        transform: translateX(-200px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Bounce Animation */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-50px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Welcome to My Website!</h1>
+
+<div class="box"></div>
+
+<button>Click Me</button>
+
+<p>My First CSS Animation</p>
+
+</body>
+</html>
