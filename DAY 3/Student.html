@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            margin: 0;
+        }
+
+        header {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            width: 80%;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            padding: 10px;
+            width: 95%;
+            margin: 10px 0;
+        }
+
+        button {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #34495e;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Student Management System</h1>
+    <p>Manage Student Information</p>
+</header>
+
+<div class="container">
+
+    <h2>Add Student Details</h2>
+
+    <form>
+        <label>Student Name:</label>
+        <input type="text" placeholder="Enter Student Name">
+
+        <label>Register Number:</label>
+        <input type="text" placeholder="Enter Register Number">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter Email">
+
+        <label>Department:</label>
+        <select>
+            <option>Select Department</option>
+            <option>Computer Science</option>
+            <option>CSBS</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>Mechanical</option>
+        </select>
+
+        <label>Year:</label>
+        <select>
+            <option>Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+
+        <button type="button">Add Student</button>
+    </form>
+
+    <h2>Student Records</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Register No</th>
+            <th>Email</th>
+            <th>Department</th>
+        </tr>
+
+        <tr>
+            <td>Ahila M</td>
+            <td>101</td>
+            <td>ahila@gmail.com</td>
+            <td>CSBS</td>
+        </tr>
+
+        <tr>
+            <td>Arun</td>
+            <td>102</td>
+            <td>arun@gmail.com</td>
+            <td>CSE</td>
+        </tr>
+
+    </table>
+
+</div>
+
+</body>
+</html>
